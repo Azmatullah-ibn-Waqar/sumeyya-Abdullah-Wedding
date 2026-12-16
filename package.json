@@ -1,0 +1,17 @@
+{
+  "name": "sumeyya-abdullah-wedding-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive digital Wedding invitation for Sumeyya & Abdullah (The Sayyed Family).",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
